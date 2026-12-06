@@ -21,3 +21,4 @@ data/exports/
 # Generated lead data - keep private
 data/raw_leads_*.csv
 data/qualified_leads_*.csv
+data/raw_leads_blazecrafttech.csv
