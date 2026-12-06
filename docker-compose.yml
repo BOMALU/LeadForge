@@ -1,0 +1,45 @@
+services:
+  searxng:
+    image: searxng/searxng:latest
+    container_name: leadforge-searxng
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./docker/searxng:/etc/searxng:rw
+    environment:
+      - SEARXNG_BASE_URL=http://localhost:8080/
+    restart: unless-stopped
+
+  api:
+    build: .
+    container_name: leadforge-api
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      - SEARXNG_BASE_URL=http://searxng:8080
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      - searxng
+    command: ["uvicorn", "app.api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+    restart: unless-stopped
+
+  ui:
+    build: .
+    container_name: leadforge-ui
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    environment:
+      - SEARXNG_BASE_URL=http://searxng:8080
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      - api
+    command: ["streamlit", "run", "app/ui/app.py", "--server.address", "0.0.0.0", "--port", "8501"]
+    restart: unless-stopped

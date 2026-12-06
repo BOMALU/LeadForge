@@ -1,0 +1,1 @@
+"""Hostinger SMTP sender package."""

@@ -1,0 +1,1101 @@
+﻿"Business Name","City / Area","Contact Email","Phone Number","Website Status","Website URL","Main Issue / Angle","Recommended Service","Draft Email Subject","Draft Email Body","Send Status"
+"Rainbow Assets Private Limited","Rasulgarh, Bhubaneswar","connect@rainbowassets.com","+91 7077764872 / +91 9853011901","Has Website","https://rainbowassets.com/","1) Missing homepage <meta name=""description"">—social/search preview (og:description) pulls raw filter text (""Select Status Sale Select Type Apartment...""), and schema description is empty. 2) Heavy ~433 KB homepage HTML with 5 duplicate property search forms across carousel slides.","Digital Marketing Solutions","Quick SEO & preview fix for rainbowassets.com","Hi Rainbow Assets team,
+
+I was looking at rainbowassets.com and noticed that your homepage is missing a meta description, which causes your link preview to pull raw property filter labels (""Select Status Sale Select Type Apartment..."") instead of a clean pitch. The homepage HTML is also quite heavy (~433 KB with 5 repeated search forms), which can weigh down mobile load.
+
+At BlazeCraftTech, we help real estate firms fix these SEO and search-visibility gaps to turn local property searches into direct inquiries.
+
+Would you be open to a quick 10-minute chat this week to share a few specific fixes?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Lingaraj Estates","Old Station Square / Cuttack Road, Bhubaneswar","Sales@lingarajestates.com","+91 7077772047 / +91 7077772048","Has Website","https://lingarajestates.com/","1) Homepage serves uncached (x-hcdn-cache-status: DYNAMIC, ~1.91s upstream response time observed) and exposes xmlrpc.php. 2) Generic H1 (""Welcome to Lingaraj Estates — Where Dreams Take Shape"") lacks Bhubaneswar/property keywords, and the only homepage form is tied to one project (celestia-enquiry-form).","QA Services & Tech Consulting","Quick technical & conversion check for lingarajestates.com","Hi Lingaraj Estates team,
+
+I ran a quick technical check on lingarajestates.com and noticed a couple of easy wins: your homepage is currently bypassing CDN page caching (DYNAMIC status with ~1.9s upstream response time) and still has xmlrpc.php exposed. On the conversion side, the main H1 (""Welcome to Lingaraj Estates"") doesn't mention Bhubaneswar or property types, and the homepage inquiry form is tied only to Celestia.
+
+At BlazeCraftTech, we help businesses audit and tighten WordPress performance, security, and lead-capture flows so ad and search traffic converts better.
+
+Would you be open to a brief 10-minute call this week to walk through these findings?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Shree Infra Properties","Bomikhal / Rasulgarh, Bhubaneswar","shreeinfra3@gmail.com","+91 8984814634","Has Website","https://shreeinfraproperties.com/","1) Slow initial HTML load (~2.21s just for the 156 KB HTML document, with no LiteSpeed cache-hit header). 2) 7 of 17 homepage images have empty alt="""" attributes, missing local image-SEO signals.","Website Development","Quick speed & SEO fix for shreeinfraproperties.com","Hi Shree Infra Properties team,
+
+I was checking shreeinfraproperties.com and noticed two quick improvements that could help convert more local property buyers: the homepage HTML alone takes ~2.2s to load (without page caching active), and 7 of the 17 homepage images have empty alt attributes—missing out on local image-search visibility.
+
+At BlazeCraftTech, we help real estate firms speed up their sites, add interactive property filtering, and tighten technical SEO so visitors stay and inquire.
+
+Would you be open to a quick 10-minute call this week to share a few specific suggestions?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Raghuraj Estates Private Limited","Kapila Prasad, Old Town, Bhubaneswar","bira.acs@gmail.com","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building an online presence for Raghuraj Estates","Hi Raghuraj Estates team,
+
+I came across Raghuraj Estates Private Limited while researching real estate firms in Old Town, Bhubaneswar, and noticed you currently don't have a standalone website—meaning local buyers searching online have no direct way to view your properties or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help agencies capture local search traffic and build instant credibility.
+
+Would you be open to a quick 10-minute chat this week to see how a clean website could bring in more direct leads?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Sai Infra Pvt Ltd","Baramunda, Bhubaneswar","info@saiinfra.in","+91 82492 70945","Has Website","https://saiinfra.in/","1) Missing homepage <meta name=""description"">, plus duplicate <title> and <meta name=""viewport""> tags (with maximum-scale=1.0 restricting mobile zoom). 2) No property inquiry or callback form on the homepage—the only form present is a theme login form (kitchor-login-form-ajax).","Website Development","Quick conversion & SEO fix for saiinfra.in","Hi Sai Infra team,
+
+I was reviewing saiinfra.in and noticed two quick fixes that could help you capture more buyer inquiries: the homepage doesn't have a property inquiry or callback form (only a login form is present), and the page HTML has a missing meta description alongside duplicate <title> and viewport tags.
+
+At BlazeCraftTech, we help real estate agencies clean up their WordPress structure, add high-converting inquiry flows, and fix technical SEO so local buyers can reach you effortlessly.
+
+Would you be open to a brief 10-minute call this week to go over these fixes?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Build Reach Real Cons","Janla, Bhubaneswar","Not publicly listed","+91 8043886725","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Establishing a dedicated website for Build Reach Real Cons","Hi Build Reach Real Cons team,
+
+I came across your projects in Janla, Bhubaneswar (including Basundhra Village) on property directories, and noticed you currently don't have a standalone company website. Relying only on third-party portals makes it harder for local buyers to verify your brand directly or submit inquiries without competing listings right next to yours.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with dedicated project pages and direct lead-capture forms so buyers come straight to you.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Mkbhoomi Infra Pvt. Ltd. (Bhoomi Infra)","Sailashree Vihar / Chandrasekharpur, Bhubaneswar","sales@bhoomiinfras.in","+91 9583260006","Has Website","https://www.bhoomiinfras.in/","1) Homepage uses 7 separate <h1> tags—including price labels like ""₹1.2cr onwards""—instead of one clear primary heading. 2) Homepage <title> (""BHOOMI INFRA - BEST BUILDER COMPANY"") and meta description omit ""Bhubaneswar"" or ""Odisha"", missing local search intent.","Digital Marketing Solutions","Quick local SEO fix for bhoomiinfras.in","Hi Bhoomi Infra team,
+
+I took a quick look at bhoomiinfras.in and noticed two easy local-SEO wins: your homepage title (""BHOOMI INFRA - BEST BUILDER COMPANY"") and meta description don't mention Bhubaneswar or Odisha, and the page currently uses 7 separate <h1> tags (including price labels like ""₹1.2cr onwards"") instead of one focused main heading.
+
+At BlazeCraftTech, we help real estate developers tighten on-page SEO and local search targeting so buyers searching in Bhubaneswar find your projects first.
+
+Would you be open to a quick 10-minute chat this week to share a few specific recommendations?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Gharabari Home & Estates Pvt. Ltd.","Kantilo / Jatni Road, Bhubaneswar","prabina.nanda@gmail.com","+91 9437166686 / +91 9861374442","Has Website","https://gharabarihome.com/","1) Bare 2-word <title> (""Gharabari Home""), missing <meta name=""description"">, and no <h1> tag on the homepage—zero Bhubaneswar or property keywords for Google. 2) Duplicate Elementor forms left with default ""New Form"" labels and a ~308 KB HTML payload (~1.66s download).","Digital Marketing Solutions","Quick SEO & lead-form fix for gharabarihome.com","Hi Gharabari Home team,
+
+I took a quick look at gharabarihome.com and noticed a few easy SEO and conversion gaps: the homepage currently has a 2-word title (""Gharabari Home""), no meta description, and no <h1> heading—so it isn't signaling Bhubaneswar or your property offerings to Google. The contact forms are also still labeled with the default ""New Form"" name.
+
+At BlazeCraftTech, we help local real estate firms fix foundational SEO and tighten inquiry flows so local buyers can find and contact you easily.
+
+Would you be open to a brief 10-minute chat this week to share a few specific fixes?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Vaastu Properties","Phulnakhara, Cuttack Road, Bhubaneswar","Not publicly listed","+91 9911414070 / +91 9873424070","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","A dedicated property website for Vaastu Properties","Hi Vaastu Properties team,
+
+I saw your Bhubaneswar-Cuttack highway listings on 99acres and YouTube, and noticed you currently don't have a standalone website. Relying only on third-party portals and video descriptions means buyers have no central place to browse all your Phulnakhara and Bhubaneswar properties or submit a direct inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with searchable listings and direct inquiry forms—so your YouTube and portal traffic converts straight to you.
+
+Would you be open to a quick 10-minute chat this week to discuss this?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Mason Estate (India) Pvt. Ltd.","Madhusudan Nagar, Nayapalli, Bhubaneswar","info@masonestateindia.com","(0674) 2540133","Has Website","https://www.masonestateindia.com","1) Missing homepage <meta name=""description"">, leaving Google search snippets auto-generated. 2) Three separate <h1> tags on the homepage (""Building homes around your hopes & aspirations"", ""Flats in Patia, Bhubaneswar"", ""Luxury Living Starts Here."") diluting heading hierarchy.","Digital Marketing Solutions","Quick SEO check for masonestateindia.com","Hi Mason Estate team,
+
+I took a quick look at masonestateindia.com—your site loads fast, which is great, though I noticed two easy on-page SEO gaps: the homepage is missing a <meta name=""description""> tag (so search snippets get auto-generated), and it uses three separate <h1> headings instead of one clear primary heading.
+
+At BlazeCraftTech, we help real estate developers tighten technical SEO and local search campaigns so high-intent buyers in Bhubaneswar click through and inquire.
+
+Would you be open to a quick 10-minute chat this week to share a few specific recommendations?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Sai Home Properties","Patia, Bhubaneswar","Sanjib40mohanty@gmail.com","+91 90400 44440","Has Website","https://saihomeproperties.com/","1) Bare 3-word <title> (""Sai Home Properties"") and missing <meta name=""description""> on the homepage, leaving out Bhubaneswar/Patia property keywords. 2) Four separate <h1> tags on the homepage (including ""Get in Touch""), diluting heading hierarchy.","Digital Marketing Solutions","Quick SEO check for saihomeproperties.com","Hi Sai Home Properties team,
+
+I took a quick look at saihomeproperties.com and noticed two easy local-SEO fixes: your homepage title is just ""Sai Home Properties"" with no meta description (missing Bhubaneswar and Patia property keywords in search results), and the page uses four separate <h1> tags—including ""Get in Touch""—instead of one primary heading.
+
+At BlazeCraftTech, we help real estate agencies optimize on-page SEO and local search campaigns so buyers and renters in Patia and Bhubaneswar find your listings first.
+
+Would you be open to a quick 10-minute chat this week to share a few specific suggestions?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Shuvam Construction","Vivekananda Marg, Bhubaneswar","contact@shuvamconstruction.com","+91 7205801888 / +91 9437482693","Has Website","https://shuvamconstruction.com/","1) Duplicate <meta name=""description""> tags on the homepage—the first one is empty (content=""""), which can cause search engines to ignore the populated one below it. 2) Missing <h1> tag on the homepage, plus uncached CDN responses (DYNAMIC status, ~0.81s upstream TTFB).","QA Services & Tech Consulting","Quick technical & SEO check for shuvamconstruction.com","Hi Shuvam Construction team,
+
+I ran a quick technical check on shuvamconstruction.com and spotted two easy wins: the homepage outputs two <meta name=""description""> tags where the first one is completely blank (content=""""), and there is no <h1> heading on the homepage. Your pages are also serving as DYNAMIC (uncached) at the CDN edge.
+
+At BlazeCraftTech, we help real estate developers run technical QA and WordPress audits to clean up plugin conflicts, caching, and on-page structure so search traffic converts smoothly.
+
+Would you be open to a quick 10-minute chat this week to share these findings?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Evos Buildcon Pvt. Ltd.","Baramunda, Bhubaneswar","support@evos.co.in","+91 9776099997 / +91 9040051152","Has Website","https://evosbuildcon.com/","1) Heavy ~462 KB homepage HTML taking ~2.06s just for initial HTML download (cf-cache-status: DYNAMIC, no page-cache hit). 2) Zero <form> elements and zero <h1> tags on the homepage—no direct on-page inquiry form or primary H1 heading.","Website Development","Quick speed & inquiry-flow check for evosbuildcon.com","Hi Evos Buildcon team,
+
+I was reviewing evosbuildcon.com and noticed two quick opportunities to boost mobile conversions: the homepage HTML alone is ~462 KB and takes ~2.06s to download without page caching active, and there is no direct inquiry form or <h1> heading on the homepage itself.
+
+At BlazeCraftTech, we help real estate developers optimize page speed, streamline mobile inquiry flows, and tighten technical structure so high-intent buyers convert faster.
+
+Would you be open to a quick 10-minute chat this week to walk through these findings?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Khushi Realcon Pvt. Ltd.","Mancheswar Industrial Estate, Bhubaneswar","info@khushirealcon.com","+91 9437706000","Has Website","https://khushirealcon.com/","1) PHP session cookies (PHPSESSID, transient_key) force Cache-Control: no-store, no-cache and cf-cache-status: DYNAMIC, disabling page caching and pushing initial HTML load to ~2.13s. 2) Heavy ~510 KB homepage HTML with 11 <form> blocks (duplicate project lead forms + hidden login forms) and two <h1> tags.","QA Services & Tech Consulting","Quick speed & caching fix for khushirealcon.com","Hi Khushi Realcon team,
+
+I ran a quick technical check on khushirealcon.com and noticed something costing you mobile speed: active PHP session cookies (PHPSESSID) are forcing Cache-Control: no-store, no-cache on the homepage, which bypasses Cloudflare/LiteSpeed caching and pushes the initial HTML download to ~2.13s across ~510 KB (with 11 embedded form blocks).
+
+At BlazeCraftTech, we help real estate teams audit WordPress performance bottlenecks, fix cache-busting plugins, and streamline lead forms so paid and organic traffic loads fast.
+
+Would you be open to a brief 10-minute call this week to go over these findings?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Acestate Builders (AI-Sunil Projects Pvt. Ltd.)","Satya Vihar, Rasulgarh, Bhubaneswar","Not publicly listed","+91 76059 10647","Has Website","https://www.acestatebuilders.com/","1) Zero <form> elements on the homepage—visitors have no direct web inquiry or site-visit booking form. 2) No public business email address listed on the site, relying solely on phone/WhatsApp.","Website Development","Adding a direct inquiry & booking flow to acestatebuilders.com","Hi Acestate Builders team,
+
+I took a look at acestatebuilders.com—your page loads very fast, though I noticed visitors currently have no embedded inquiry or site-visit booking form on the homepage (and no public contact email listed), which can cost you leads from buyers who prefer not to call or message right away.
+
+At BlazeCraftTech, we help real estate developers add clean, mobile-first inquiry and site-visit booking flows that capture leads 24/7.
+
+Would you be open to a quick 10-minute chat this week to discuss adding this?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Utkal Builders","Saheed Nagar, Bhubaneswar","sales@utkalbuilders.com","+91 95091 21121 / +91 89269 74119","Has Website","https://utkalbuilders.com/","1) Heavy ~626 KB homepage HTML taking ~2.39s just for initial HTML download (no page-cache hit header). 2) Generic 4-word <meta name=""description""> (""Multiple smiles. Infinite happiness""), generic <title> (""Home - Utkal Builders""), and zero <h1> tags on the homepage.","Website Development","Quick speed & SEO check for utkalbuilders.com","Hi Utkal Builders team,
+
+I ran a quick check on utkalbuilders.com and noticed two high-impact fixes: the homepage HTML alone is ~626 KB and takes ~2.39s to download without page caching active, and the homepage has a generic <title> (""Home - Utkal Builders""), a 4-word meta description (""Multiple smiles. Infinite happiness""), and no <h1> heading—missing Bhubaneswar property keywords.
+
+At BlazeCraftTech, we help established builders speed up WordPress performance and tighten on-page SEO so local buyers find and convert faster.
+
+Would you be open to a quick 10-minute call this week to go over these findings?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Z Estates","Acharya Vihar, Bhubaneswar","care@zengineers.in","+91 674 2540806 / +91 94374 76133","Has Website","https://www.zestates.in/","1) Homepage <title>, <meta name=""description"">, and <h1> completely omit ""Bhubaneswar"" or ""Odisha"", missing local search intent. 2) Uncached LiteSpeed homepage (~1.75s to download ~292 KB HTML) with duplicate Buyer-Feedback form(Popup) forms in the DOM.","Digital Marketing Solutions","Quick local SEO & speed fix for zestates.in","Hi Z Estates team,
+
+I was looking at zestates.in and noticed that your homepage title, meta description, and main <h1> heading don't mention Bhubaneswar or Odisha—missing out on local property search intent. The homepage HTML (~292 KB) also takes ~1.75s to load without page caching active.
+
+At BlazeCraftTech, we help real estate brands optimize local SEO, search snippets, and landing-page speed to turn Bhubaneswar searches into site-visit inquiries.
+
+Would you be open to a brief 10-minute chat this week to share a few specific recommendations?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"My Homes Estate","Bharatpur / Baramunda, Bhubaneswar","myhomesestate@gmail.com","+91 73813 60887 / +91 85980 18955","Has Website","https://myhomesestate.com/","1) 13+ separate <h1> tags on the homepage (used for section titles, slider captions, and JS templates), and <meta name=""description""> duplicates <title>. 2) Callback_form, contact_form, and otp_form all use method=""GET"" (and GET / sets a JWT token cookie with Cache-Control: private).","QA Services & Tech Consulting","Quick technical & form QA check for myhomesestate.com","Hi My Homes Estate team,
+
+I ran a quick technical check on myhomesestate.com and spotted a few easy fixes: your callback, contact, and OTP forms are configured with method=""GET"" instead of POST, and the homepage uses 13+ separate <h1> tags with a meta description that duplicates the page title.
+
+At BlazeCraftTech, we provide QA audits and technical consulting to fix form behavior, caching, and on-page structure so your leads are captured reliably.
+
+Would you be open to a quick 10-minute chat this week to walk through these items?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Shree Jagannath Consultancy","Bhubaneswar (PIN 751010)","sahoomahesh85@gmail.com","Not publicly listed","Has Website","http://www.shreejagannathconsultancy.co.in/","1) https://shreejagannathconsultancy.co.in/ redirects down to insecure http:// while sending Strict-Transport-Security (HSTS conflict), plus PHPSESSID disables caching. 2) Hidden <h1> (class=""h1_hide"") and inquiry forms posting off-domain to catalog.realestateindia.com.","QA Services & Tech Consulting","Fixing the HTTPS redirect & inquiry forms on shreejagannathconsultancy.co.in","Hi Mahesh / Shree Jagannath Consultancy team,
+
+I checked shreejagannathconsultancy.co.in and noticed a technical issue that can hurt buyer trust: visiting the https:// URL redirects back down to insecure http:// while still sending an HSTS header, and your inquiry forms submit off-domain to a third-party catalog URL.
+
+At BlazeCraftTech, we help property consultancies fix SSL/HSTS redirects, replace rigid directory templates, and route inquiries directly to your own team.
+
+Would you be open to a quick 10-minute chat this week to discuss fixing this?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Radha Krishna Properties","Patrapada, Bhubaneswar","rkrealty001@gmail.com","+91 99370 69166","Has Website","https://www.radhakrishnaproperties.in/","1) 3-hop redirect chain passing through insecure http:// (https:// -> http://www. -> https://www.), running end-of-life PHP/7.4.33 with PHPSESSID disabling cache. 2) Hidden <h1> (class=""h1_hide"") and inquiry forms posting off-domain to catalog.realestateindia.com.","Website Development","Upgrading radhakrishnaproperties.in from template & PHP 7.4","Hi Radha Krishna Properties team,
+
+I took a quick look at radhakrishnaproperties.in and noticed the site currently routes through an insecure http:// redirect hop, runs on outdated PHP 7.4, and sends inquiry forms off-domain to a third-party catalog template (with a hidden <h1> tag).
+
+At BlazeCraftTech, we build fast, modern, standalone real estate websites so local buyers in Patrapada and Bhubaneswar see your brand directly and inquire without third-party friction.
+
+Would you be open to a brief 10-minute call this week to explore upgrading your site?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"SJ Developers & Housing Pvt. Ltd.","Patia, Bhubaneswar","crm@sjdevelopers.com","+91 9937010007 / 0674-2726075","Has Website","https://www.sjdevelopers.com/","1) Slow initial HTML load (~4.42s) on ASP.NET. 2) 1-word <meta name=""description""> (""SjDevelopers""), generic <title> (""Home - Sj Developers""), and 4 separate <h1> tags.","Digital Marketing Solutions","Quick SEO & speed fix for sjdevelopers.com","Hi SJ Developers team,
+
+I took a quick look at sjdevelopers.com and noticed a few easy SEO and speed wins: the homepage takes ~4.4s to load initial HTML, uses a 1-word meta description (""SjDevelopers"") and generic ""Home - Sj Developers"" title, and has 4 separate <h1> tags.
+
+At BlazeCraftTech, we help real estate developers optimize on-page SEO and site speed so local buyers in Patia and Bhubaneswar convert faster.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Urban Developers and Builders (Urban D&B)","Patia / Infocity, Bhubaneswar","homes@urbandnb.com","+91 9938882951 / +91 9237385920","Has Website","https://urbandnb.com/","1) Very slow ~5.36s initial HTML load on a heavy ~766 KB HTML payload (no page caching). 2) Missing <meta name=""description""> and zero <h1> tags on homepage.","Website Development","Quick speed & SEO fix for urbandnb.com","Hi Urban D&B team,
+
+I ran a quick check on urbandnb.com and noticed the homepage HTML is ~766 KB and takes ~5.36s to download without page caching active, while also missing a <meta name=""description""> and <h1> heading.
+
+At BlazeCraftTech, we help builders speed up WordPress performance and tighten on-page structure so mobile buyers stay and inquire.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"RAAN Properties Pvt Ltd","Patia / KIIT Road, Bhubaneswar","info@raanproperties.com","+91 9861932875 / +91 7381063634","Has Website","https://raanproperties.com/","1) Running end-of-life PHP/7.4.33. 2) 3 separate <h1> tags on homepage diluting heading hierarchy.","QA Services & Tech Consulting","Quick technical & PHP upgrade check for raanproperties.com","Hi RAAN Properties team,
+
+I ran a quick technical check on raanproperties.com and noticed the site is still running end-of-life PHP 7.4 and uses 3 separate <h1> headings on the homepage.
+
+At BlazeCraftTech, we provide technical QA audits and WordPress upgrades to keep real estate sites fast, secure, and SEO-clean.
+
+Would you be open to a brief 10-minute call this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Harshpriya Group","Saheed Nagar, Bhubaneswar","info@harshpriya.com","+91 7317316764","Has Website","https://harshpriya.in/","1) Zero <h1> tags on the homepage. 2) 14 separate <form> blocks embedded in the ~236 KB homepage DOM.","QA Services & Tech Consulting","Quick DOM & SEO check for harshpriya.in","Hi Harshpriya Group team,
+
+I took a quick look at harshpriya.in and noticed the homepage has zero <h1> headings and embeds 14 separate <form> blocks in the initial HTML, adding unnecessary DOM weight.
+
+At BlazeCraftTech, we help real estate developers streamline lead forms and tighten technical SEO so paid and search traffic converts smoothly.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Akankhya Developers Pvt. Ltd.","Jaydev Vihar, Bhubaneswar","akankhyadevelopers@gmail.com","+91 9437037197 / 0674-2552040","Has Website","https://akankhyadevelopers.com/","1) Slow ~4.42s initial HTML load on a heavy ~465 KB uncached HTML payload. 2) Zero <h1> tags on the homepage.","Website Development","Quick speed & SEO check for akankhyadevelopers.com","Hi Akankhya Developers team,
+
+I checked akankhyadevelopers.com and noticed the homepage HTML is ~465 KB and takes ~4.4s to load without page caching, and has zero <h1> headings for search engines.
+
+At BlazeCraftTech, we help real estate developers speed up WordPress performance and improve mobile conversion flows.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Rudranandini Construction & Developers Pvt. Ltd.","Jharpada / Laxmisagar, Bhubaneswar","hello@rudranandiniconstruction.com","+91 7377588888 / +91 9437543834","Has Website","https://www.rnconstructiondevelopers.in/","1) Slow ~3.56s initial HTML load on ~194 KB uncached HTML payload.","Website Development","Quick speed optimization check for rnconstructiondevelopers.in","Hi Rudranandini Construction team,
+
+I took a quick look at rnconstructiondevelopers.in—your SEO structure is clean, though the initial HTML takes ~3.56s to load without page caching active, which can cause mobile visitors to drop off.
+
+At BlazeCraftTech, we help real estate developers optimize page load times and Core Web Vitals so more visitors stay and inquire.
+
+Would you be open to a brief 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Trishna Real Estate (P) Ltd.","IRC Village, Nayapalli, Bhubaneswar","info@trishnaestate.com","Not publicly listed","Has Website","http://www.trishnaestate.com/","1) Serves over insecure HTTP (no HTTPS redirect). 2) Zero <form> elements on homepage and 7 separate <h1> tags.","Website Development","Securing & modernizing trishnaestate.com","Hi Trishna Real Estate team,
+
+I checked trishnaestate.com and noticed the site still serves over insecure HTTP without redirecting to HTTPS, has no embedded inquiry form on the homepage, and uses 7 separate <h1> tags.
+
+At BlazeCraftTech, we help established real estate firms modernize legacy websites with HTTPS, mobile-first design, and direct lead-capture forms.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"OLF Reality and Construction Pvt. Ltd.","IRC Village, Nayapalli, Bhubaneswar","olfreality@gmail.com","+91 674 2553200 / +91 94375 97378","Has Website","https://olfreality.com/","1) Very slow ~5.48s initial HTML load. 2) Missing homepage <meta name=""description"">.","Website Development","Quick speed & SEO fix for olfreality.com","Hi OLF Reality team,
+
+I ran a quick check on olfreality.com and noticed the homepage takes ~5.48s just for the initial HTML to load and is missing a <meta name=""description""> tag.
+
+At BlazeCraftTech, we help real estate firms speed up slow sites and fix technical SEO so local buyers in Bhubaneswar find and contact you easily.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Shree Jagannath Properties & Developers","IRC Village, Nayapalli, Bhubaneswar","email.sjpd@gmail.com","+91 674 2551411 / +91 98610 25849","Has Website","https://sjpd.in/","1) Missing homepage <meta name=""description""> and 3 separate <h1> tags. 2) Zero <form> elements on homepage (~2.02s HTML load).","Website Development","Quick SEO & lead-form fix for sjpd.in","Hi Shree Jagannath Properties team,
+
+I checked sjpd.in and noticed the homepage is missing a <meta name=""description"">, has no embedded inquiry form, and uses 3 separate <h1> tags.
+
+At BlazeCraftTech, we help real estate developers add clean inquiry flows and fix on-page SEO so local searches turn into direct leads.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Hi-Tech Estate & Promoters Pvt. Ltd.","Saheed Nagar, Bhubaneswar","info@hi-techpromoters.com","+91 674 2546390 / 2542899","Has Website","http://www.hi-techpromoters.com/","1) Serves over insecure HTTP (no HTTPS redirect). 2) Missing <meta name=""description""> and 4 separate <h1> tags on homepage.","Website Development","HTTPS & SEO upgrade for hi-techpromoters.com","Hi Hi-Tech Estate & Promoters team,
+
+I took a look at hi-techpromoters.com and noticed it still loads over insecure HTTP, is missing a homepage meta description, and uses 4 separate <h1> tags.
+
+At BlazeCraftTech, we help real estate firms upgrade legacy sites with SSL security, mobile-first layouts, and technical SEO.
+
+Would you be open to a brief 10-minute call this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Sekhar Builders","Saheed Nagar / Nayapalli, Bhubaneswar","sekharbuilders@gmail.com","+91 94370 62040 / +91 94382 99105","Has Website","https://www.sekharbuilders.com/","1) Minimal 818-byte SPA shell with zero <h1> tags and zero <form> elements in initial HTML. 2) 2-word <meta name=""description""> (""Sekhar Builders"").","Digital Marketing Solutions","Quick SEO & visibility fix for sekharbuilders.com","Hi Sekhar Builders team,
+
+I checked sekharbuilders.com and noticed the initial HTML is an 818-byte shell with zero <h1> tags, no embedded form, and a 2-word meta description (""Sekhar Builders""), which limits Google indexing for Bhubaneswar property searches.
+
+At BlazeCraftTech, we help builders fix SPA SEO and metadata so local buyers discover your projects on Google.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"S.A.R. Infra & Developers","Khandagiri, Bhubaneswar","mohapatrasangramkeshari02@gmail.com","+91 89842 14913","Has Website","http://sarinfradevelopers.in/","1) Serves over insecure HTTP (no HTTPS) and runs end-of-life PHP/7.4.33. 2) 11 <form> blocks in DOM on a catalog template.","QA Services & Tech Consulting","Fixing HTTP & PHP 7.4 on sarinfradevelopers.in","Hi S.A.R. Infra team,
+
+I ran a quick check on sarinfradevelopers.in and noticed the site loads over insecure HTTP and runs end-of-life PHP 7.4 with 11 embedded form blocks.
+
+At BlazeCraftTech, we help real estate consultants upgrade off outdated PHP/HTTP setups and streamline lead-capture flows.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Dion Group","CDA Sector-11, Cuttack","info@diongroup.in","+91 96920 12345 / +91 95830 09905","Has Website","https://www.diongroup.in/","1) Slow ~2.61s initial HTML load on a ~330 KB uncached HTML payload.","Website Development","Quick speed optimization for diongroup.in","Hi Dion Group team,
+
+I checked diongroup.in—your on-page SEO looks solid, though the ~330 KB homepage HTML takes ~2.61s to load without page caching active.
+
+At BlazeCraftTech, we help real estate developers speed up WordPress page delivery and Core Web Vitals so mobile buyers convert faster.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"BhuLaxmi Developers & Co. Pvt. Ltd.","IRC Village, Bhubaneswar","bhulaxmidevelopers8@gmail.com","+91 90901 26555","Has Website","https://www.bhulaxmidevelopers.com/","1) Slow ~3.70s initial HTML load (uncached).","Website Development","Quick speed optimization for bhulaxmidevelopers.com","Hi BhuLaxmi Developers team,
+
+I took a look at bhulaxmidevelopers.com—your copy and SEO tags are well structured, though the homepage HTML takes ~3.70s to load without edge/page caching.
+
+At BlazeCraftTech, we help real estate developers optimize server caching and mobile load speed so ad and search traffic doesn't bounce.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"NextGen Homes","Bhubaneswar & Cuttack","Not publicly listed","+91 90009 14614","Has Website","https://nextgenhomes.in/","1) Zero <form> elements on homepage (no embedded estimate/inquiry form). 2) ~1.75s initial HTML load without caching.","Website Development","Adding an instant estimate & inquiry form to nextgenhomes.in","Hi NextGen Homes team,
+
+I checked nextgenhomes.in and noticed there is no embedded inquiry or construction-estimate form directly on the homepage (and the HTML loads in ~1.75s uncached).
+
+At BlazeCraftTech, we help builders add high-converting estimate and inquiry flows right on the landing page.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"GK Real Estates Private Limited","Gopinathpur, Puri","contact@gkrealestates.in","+91 85538 29382","Has Website","https://www.gkrealestates.in/","1) Live website displays a ""Coming Soon"" placeholder (2.6 KB, h1=0, forms=0, desc=MISSING) taking ~2.12s to load.","Website Development","Launching a full property site for gkrealestates.in","Hi GK Real Estates team,
+
+I visited gkrealestates.in and noticed it currently shows a ""Coming Soon"" placeholder page with no project details, meta description, or inquiry form.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with project showcases and direct lead-capture forms.
+
+Would you be open to a quick 10-minute chat this week to get your full site live?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Berhampur Properties","Gate Bazar, Berhampur","Not publicly listed","+91 7789922789","Has Website","https://www.berhampurproperty.com/","1) 8 separate <form> blocks in DOM on a directory-style catalog template (~110 KB HTML).","Website Development","Upgrading berhampurproperty.com to a custom site","Hi Berhampur Properties team,
+
+I took a look at berhampurproperty.com and noticed it runs on a heavy directory-style catalog template with 8 embedded form blocks.
+
+At BlazeCraftTech, we build clean, custom real estate websites that put your brand front and center with streamlined inquiry flows.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"KNP Developers Pvt. Ltd.","Ambapua, Berhampur","Not publicly listed","+91 8047021320","Has Website","https://www.knpdeveloper.in/","1) Running end-of-life PHP/7.4.33 on a catalog template with 3 embedded forms.","QA Services & Tech Consulting","Quick PHP 7.4 & template audit for knpdeveloper.in","Hi KNP Developers team,
+
+I ran a quick check on knpdeveloper.in and noticed the site runs on outdated PHP 7.4 and a rigid catalog template.
+
+At BlazeCraftTech, we help real estate developers modernize legacy sites, upgrade PHP/security, and improve lead conversion.
+
+Would you be open to a brief 10-minute call this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Dream Acres","Gandhi Nagar, Berhampur","Not publicly listed","+91 8260788700","Has Website","https://www.dreamacre.co.in/","1) Running end-of-life PHP/7.4.33 on a ~140 KB catalog template.","QA Services & Tech Consulting","Quick technical & PHP 7.4 check for dreamacre.co.in","Hi Dream Acres team,
+
+I checked dreamacre.co.in and noticed it currently runs on end-of-life PHP 7.4 on a catalog template.
+
+At BlazeCraftTech, we help real estate firms audit and upgrade legacy web setups for better security, speed, and lead capture.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Ramkrishna Real Estate","Berhampur-Gopalpur Main Road, Berhampur","info@ramkrishnarealestate.com","+91 9078159074 / +91 7751017446","Has Website","https://ramkrishnarealestate.com/","1) Very slow ~7.33s initial HTML load. 2) Missing homepage <meta name=""description""> and zero <h1> tags.","Website Development","Fixing 7.3s load time & SEO on ramkrishnarealestate.com","Hi Ramkrishna Real Estate team,
+
+I checked ramkrishnarealestate.com and noticed the homepage takes ~7.3s just to download the initial HTML, and is missing a <meta name=""description""> and <h1> heading.
+
+At BlazeCraftTech, we help real estate teams fix slow WordPress builds and technical SEO so local buyers don't bounce.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Brahmani Developers","Civil Township, Rourkela","info@brahmanidevelopers.com","+91 7873022921 / +91 7873022922","Has Website","https://brahmanidevelopers.com/","1) Zero <h1> tags and 2-word <title> (""Brahmani Developers"") omitting Rourkela/Odisha. 2) cf-cache-status: DYNAMIC with 5 forms.","Digital Marketing Solutions","Quick local SEO fix for brahmanidevelopers.com","Hi Brahmani Developers team,
+
+I checked brahmanidevelopers.com and noticed the homepage has zero <h1> tags and a 2-word title (""Brahmani Developers"") without Rourkela or property keywords, plus dynamic uncached responses.
+
+At BlazeCraftTech, we help developers optimize local SEO so buyers in Rourkela find your projects first.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Bashukinath Builders Pvt. Ltd.","Civil Township, Rourkela","bashukinathbuilder@gmail.com","+91 9437246501 / +91 8280032222","Has Website","https://www.bashukinathgroup.com/","1) Empty <meta name=""description""> (content="""") and all-caps <title> (""BASHUKINATH GROUP""). 2) 7 separate <h1> tags and ~2.28s load.","Digital Marketing Solutions","Quick SEO check for bashukinathgroup.com","Hi Bashukinath Builders team,
+
+I took a look at bashukinathgroup.com and noticed the homepage meta description is blank, the title omits Rourkela/real estate, and the page uses 7 separate <h1> tags.
+
+At BlazeCraftTech, we help real estate builders tighten on-page SEO and search snippets to attract more local buyer inquiries.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Shyam Builders","Koel Nagar, Rourkela","Not publicly listed","+91 7846904908 / +91 8018020140","Has Website","https://shyambuilders.in/","1) Missing homepage <meta name=""description""> and 9 separate <h1> tags. 2) Zero <form> elements on homepage.","Website Development","Quick SEO & inquiry-form fix for shyambuilders.in","Hi Shyam Builders team,
+
+I checked shyambuilders.in and noticed the homepage is missing a meta description, uses 9 separate <h1> tags, and has no embedded inquiry form.
+
+At BlazeCraftTech, we help builders streamline on-page SEO and add direct inquiry forms so visitors convert easily.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"BrickDeal (DLP Enterprises)","Hanspal, Bhubaneswar","info@brickdeal.in","+91 6372906929 / +91 7377903394","Has Website","https://brickdeal.in/","1) Minimal ~6 KB SPA shell with 1-word <title> (""BrickDeal""), missing <meta name=""description"">, zero <h1> tags, and zero <form> elements.","Digital Marketing Solutions","Quick SEO & indexing fix for brickdeal.in","Hi BrickDeal team,
+
+I checked brickdeal.in and noticed the homepage HTML serves a minimal shell with a 1-word title (""BrickDeal""), no meta description, and zero <h1> headings—limiting Google indexing for Bhubaneswar and Cuttack property searches.
+
+At BlazeCraftTech, we help property portals fix SPA SEO and metadata to drive organic buyer traffic.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Mega Builders and Developers","District Center, Chandrasekharpur, Bhubaneswar","info@megabuilders.co.in","0674-2301050","Has Website","https://megabuilders.co.in/","1) Live homepage returns ""Page not found"" <title> (~4.80s load, desc=MISSING, h1=0).","QA Services & Tech Consulting","Urgent: megabuilders.co.in homepage shows Page not found","Hi Mega Builders team,
+
+I tried visiting megabuilders.co.in and noticed the homepage currently renders a ""Page not found"" title with no meta description or <h1> heading (and takes ~4.8s to load).
+
+At BlazeCraftTech, we help real estate developers fix broken WordPress routing, performance, and SEO so you don't lose buyer traffic.
+
+Would you be open to a quick 10-minute call this week to get this resolved?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Nimra Promoters & Builders Pvt Ltd","Bhubaneswar","info@nimraservices.com","+91 9040086200 / +91 9778886211","Has Website","https://nimraservices.com/","1) Slow ~3.63s initial HTML load (~221 KB uncached). 2) 12 separate <h1> tags on homepage.","QA Services & Tech Consulting","Quick speed & SEO structure check for nimraservices.com","Hi Nimra Promoters team,
+
+I checked nimraservices.com and noticed the homepage HTML (~221 KB) takes ~3.63s to load uncached and uses 12 separate <h1> tags.
+
+At BlazeCraftTech, we help real estate developers optimize WordPress caching and heading hierarchy for better mobile speed and rankings.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Pattnaik Properties","Bhubaneswar","Pattnaikproperties@gmail.com","+91 9668347633","Has Website","https://pattnaikproperties.com/","1) Zero <h1> tags and zero <form> elements on homepage. 2) Generic <title> (""Home - Pattnaik Properties"") omitting Bhubaneswar/Odisha.","Website Development","Quick conversion & SEO check for pattnaikproperties.com","Hi Pattnaik Properties team,
+
+I took a look at pattnaikproperties.com and noticed the homepage has zero <h1> tags, no embedded inquiry form, and a generic ""Home - Pattnaik Properties"" title.
+
+At BlazeCraftTech, we help real estate consultancies add direct lead-capture forms and optimize local SEO.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Lee-On Homes Pvt. Ltd.","Baramunda, Bhubaneswar","leeondigitals@gmail.com","+91 9337869276 / +91 9040072266","Has Website","https://leeonhomes.com/","1) Zero <form> elements on the homepage (no direct inquiry/callback form on landing page).","Website Development","Adding a direct inquiry form to leeonhomes.com","Hi Lee-On Homes team,
+
+I checked leeonhomes.com—your Next.js site loads fast and your SEO tags look clean, though there is no embedded inquiry or callback form directly on the homepage.
+
+At BlazeCraftTech, we help real estate teams add frictionless landing-page lead forms to boost visitor-to-inquiry conversions.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Mahadev Realty (Mahadev Heights Annex)","Nayabazar Square, Chauliaganj, Cuttack","info@mahadevrealty.in","+91 90909 22555","Has Website","https://mahadevheightsannex.com/","1) Zero <h1> tags on the homepage (~196 KB HTML).","Digital Marketing Solutions","Quick on-page SEO check for mahadevheightsannex.com","Hi Mahadev Realty team,
+
+I took a quick look at mahadevheightsannex.com—your site loads fast, though the homepage currently has zero <h1> heading tags for Google to anchor your Nayabazar, Cuttack project keywords.
+
+At BlazeCraftTech, we help real estate developers tighten technical SEO and local search campaigns.
+
+Would you be open to a brief 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Dhiraj Sky Estate LLP","Gosaninuagaon, Berhampur","dkc.sana@gmail.com","+91 99387 59999","Has Website","https://dhirajskyestates.in/","1) Zero <form> elements on the ~281 KB homepage (no direct inquiry form on landing page).","Website Development","Adding a direct plot-inquiry form to dhirajskyestates.in","Hi Dhiraj Sky Estate team,
+
+I checked dhirajskyestates.in and noticed the ~281 KB homepage has no embedded plot-inquiry or callback form directly on the page.
+
+At BlazeCraftTech, we help real estate developers add streamlined landing-page inquiry flows that convert local buyers 24/7.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Realestatewallah","Patia, Bhubaneswar","info@realestatewallah.com","+91 93480 22525","Has Website","https://realestatewallah.com/","1) Heavy ~496 KB uncached HTML (~2.34s load) with zero <h1> tags. 2) Meta description dumps raw filter dropdown labels (""All Status For Rent For Sale..."").","Digital Marketing Solutions","Quick SEO & snippet fix for realestatewallah.com","Hi Realestatewallah team,
+
+I checked realestatewallah.com and noticed the homepage meta description pulls raw filter labels (""All Status For Rent For Sale...""), there are zero <h1> tags, and the ~496 KB HTML takes ~2.34s to load uncached.
+
+At BlazeCraftTech, we help property portals fix search snippets, page weight, and local SEO.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Dealinee Estate","Sishu Vihar / Patia, Bhubaneswar","dealinee0@gmail.com","+91 97766 21999 / +91 97766 31999","Has Website","https://www.dealinee.com/","1) Minimal ~1.16 KB SPA shell with zero <h1> tags and zero <form> elements. 2) All-caps <title> (""DEALINEE ESTATE"") and generic 5-word meta description.","Website Development","Upgrading dealinee.com for local search & leads","Hi Dealinee Estate team,
+
+I checked dealinee.com and noticed the site currently serves a ~1.16 KB shell with zero <h1> tags, no inquiry form, and a generic 5-word meta description without Bhubaneswar keywords.
+
+At BlazeCraftTech, we build fast, SEO-ready real estate websites with searchable listings and direct lead forms.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Aastik Infra Project Pvt. Ltd.","Bhubaneswar","admin@aastikinfra.com","+91 90401 91119","Has Website","https://www.aastikinfra.com/","1) Minimal ~7 KB SPA shell with zero <h1> tags and zero <form> elements in initial HTML.","Website Development","Quick SEO & lead-form check for aastikinfra.com","Hi Aastik Infra team,
+
+I took a look at aastikinfra.com and noticed the initial HTML (~7 KB) has zero <h1> tags and no embedded inquiry form for search engines or fast lead capture.
+
+At BlazeCraftTech, we help real estate developers optimize SPA indexing and add high-converting inquiry flows.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Safal Constructions Pvt. Ltd.","Bhubaneswar","safalbbsr@gmail.com","+91 9090030067 / +91 9090030068","Has Website","https://safalconstructions.com/","1) Missing homepage <meta name=""description""> and zero <h1> tags. 2) Generic 2-word <title> (""Safal construction"") omitting Bhubaneswar/Odisha.","Digital Marketing Solutions","Quick local SEO fix for safalconstructions.com","Hi Safal Constructions team,
+
+I checked safalconstructions.com and noticed the homepage has a 2-word title (""Safal construction""), no meta description, and zero <h1> tags—missing Bhubaneswar property search keywords.
+
+At BlazeCraftTech, we help real estate builders fix foundational SEO to capture more local buyer traffic.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Saswat Infrastructure Pvt. Ltd.","Bhubaneswar","digital@saswatinfrastructure.com","+91 9777149900 / +91 9040555666","Has Website","https://saswatinfrastructure.com/","1) Missing homepage <meta name=""description""> and zero <h1> tags. 2) 5 embedded <form> blocks on ~222 KB uncached HTML.","Digital Marketing Solutions","Quick SEO fix for saswatinfrastructure.com","Hi Saswat Infrastructure team,
+
+I checked saswatinfrastructure.com and noticed the homepage is missing a <meta name=""description""> and has zero <h1> heading tags, while the title uses a long tagline instead of Bhubaneswar location keywords.
+
+At BlazeCraftTech, we help real estate developers tighten on-page SEO and search snippets.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Loger Developers Pvt. Ltd.","Jaydev Vihar, Bhubaneswar","logerdevelopers@gmail.com","+91 7008137228 / +91 9938895002","Has Website","https://logerdevelopers.com/","1) Live website currently returns HTTP 503 Service Unavailable (95 bytes, site down).","QA Services & Tech Consulting","Urgent: logerdevelopers.com is returning HTTP 503","Hi Loger Developers team,
+
+I tried visiting logerdevelopers.com and noticed the site is currently returning an HTTP 503 Service Unavailable error, blocking potential buyers from reaching your site.
+
+At BlazeCraftTech, we help real estate firms troubleshoot hosting/server outages and stabilize their web presence.
+
+Would you be open to a quick 10-minute call so we can help get your site back online?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Adishakti Constructions & Real Estate","Gandhi Nagar, Berhampur","adishakticonstructions01@gmail.com","+91 9861878632 / +91 7809533333","Has Website","https://acre.builders/","1) Massive ~1.15 MB raw HTML payload taking ~3.18s to load, with zero <h1> tags and zero <form> elements. 2) Meta description dumps raw menu/hero text.","Website Development","Fixing 1.15 MB page weight & inquiry flow on acre.builders","Hi Adishakti Constructions team,
+
+I checked acre.builders and noticed the homepage HTML alone is ~1.15 MB (taking ~3.18s to download) with zero <h1> tags and no embedded inquiry form.
+
+At BlazeCraftTech, we help builders rebuild bloated pages into fast, mobile-first sites that convert.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Mallia Realestates & Associates","Bhubaneswar","malliaassociates@gmail.com","+91 9090330301 / +91 9090008333","Has Website","https://www.malliaassociates.com/","1) Zero <form> elements on the homepage (no direct plot-inquiry form) and 2 separate <h1> tags.","Website Development","Adding a direct plot-inquiry form to malliaassociates.com","Hi Mallia Realestates team,
+
+I checked malliaassociates.com—your SEO metadata is clean, though the homepage currently has no embedded inquiry form for buyers looking for residential plots.
+
+At BlazeCraftTech, we help real estate agencies add high-converting inquiry flows directly on their landing pages.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Sri Jagannath Promoters and Builders (SJPB)","Khandagiri / Bhubaneswar","jagannath_builders@yahoo.co.in","Not publicly listed","Has Website","https://sjpb.in/","1) Zero <h1> tags on the homepage (~109 KB uncached HTML, ~1.57s load).","Digital Marketing Solutions","Quick on-page SEO check for sjpb.in","Hi SJPB team,
+
+I took a look at sjpb.in and noticed the homepage currently has zero <h1> heading tags and serves uncached HTML (~1.57s).
+
+At BlazeCraftTech, we help real estate developers tighten technical SEO and page speed to capture more local search inquiries.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Laxmi Infra Venture","Khandagiri, Bhubaneswar","info@laxmiinfraventure.com","Not publicly listed","Has Website","https://www.laxmiinfraventure.com/","1) Slow ~2.61s initial HTML load (~234 KB uncached) and zero <h1> tags on homepage.","Website Development","Quick speed & SEO fix for laxmiinfraventure.com","Hi Laxmi Infra Venture team,
+
+I checked laxmiinfraventure.com and noticed the ~234 KB homepage HTML takes ~2.61s to load without page caching active, and has zero <h1> heading tags.
+
+At BlazeCraftTech, we help real estate developers speed up WordPress delivery and fix on-page SEO.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Jameedaar","Patia, Bhubaneswar","support@jameedaar.com","Not publicly listed","Has Website","https://www.jameedaar.com/","1) ~5.3 KB SPA shell with zero <h1> tags and zero <form> elements. 2) Title and meta description omit Bhubaneswar/Odisha.","Digital Marketing Solutions","Quick local SEO & indexing fix for jameedaar.com","Hi Jameedaar team,
+
+I checked jameedaar.com and noticed the initial HTML is a ~5.3 KB shell with zero <h1> tags and no Bhubaneswar/Odisha keywords in the title or meta description.
+
+At BlazeCraftTech, we help proptech platforms improve SPA SEO and local search visibility.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Jay Jagannath Swami Infraprojects Pvt. Ltd.","Bhubaneswar","Not publicly listed","Not publicly listed","Has Website","https://jjsinfraprojects.com/","1) Meta description duplicates company name (""Jay Jagannath Swami Infraproject (p) Ltd"") with no Bhubaneswar/project keywords. 2) 3 separate <h1> tags on homepage.","Digital Marketing Solutions","Quick SEO snippet fix for jjsinfraprojects.com","Hi Jay Jagannath Swami Infraprojects team,
+
+I checked jjsinfraprojects.com and noticed the homepage meta description just repeats the company name without Bhubaneswar or project keywords, and uses 3 separate <h1> tags.
+
+At BlazeCraftTech, we help real estate developers optimize search snippets and local SEO.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Star Enterprises","Malipada, Jharsuguda","info@starenterprises.co.in","+91 7853946503","Has Website","https://starenterprisesjsg.com/","1) Title and meta description omit Jharsuguda/Odisha on a ~229 KB homepage.","Digital Marketing Solutions","Quick local SEO check for starenterprisesjsg.com","Hi Star Enterprises team,
+
+I checked starenterprisesjsg.com and noticed the homepage title and meta description don't mention Jharsuguda or Odisha, missing local search visibility.
+
+At BlazeCraftTech, we help construction and real estate firms optimize local SEO and lead generation.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"SS Versatech Consummators Pvt. Ltd.","Lewis Road, Bhubaneswar","info@ssversatech.com","0674-2430740 / +91 9777632740","Has Website","https://ssversatech.com/","1) Slow ~3.50s initial HTML load and zero <form> elements on homepage.","Website Development","Quick speed & inquiry-form fix for ssversatech.com","Hi SS Versatech team,
+
+I checked ssversatech.com and noticed the homepage takes ~3.50s to load initial HTML and has no embedded inquiry form directly on the page.
+
+At BlazeCraftTech, we help real estate companies speed up their websites and add direct lead-capture flows.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Surakshya Realty","Baramunda, Bhubaneswar","contact@surakshyarealty.com","+91 8895119185 / +91 8249449715","Has Website","https://surakshyarealty.com/","1) Generic <title> (""Home - Surakshya Realty"") omitting Bhubaneswar/real estate on a ~192 KB homepage.","Digital Marketing Solutions","Quick local SEO fix for surakshyarealty.com","Hi Surakshya Realty team,
+
+I took a quick look at surakshyarealty.com and noticed your homepage title is ""Home - Surakshya Realty"", missing high-intent Bhubaneswar real estate keywords.
+
+At BlazeCraftTech, we help real estate agencies optimize on-page SEO and local search campaigns.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Subham Estcon Pvt. Ltd.","Baramunda, Bhubaneswar","pradiptadipu1983@gmail.com","+91 9861201010 / +91 9437055482","Has Website","https://www.subhamestcon.co.in/","1) 8 separate <form> blocks on a ~129 KB directory-style catalog template.","Website Development","Upgrading subhamestcon.co.in to a custom site","Hi Subham Estcon team,
+
+I checked subhamestcon.co.in and noticed it runs on a catalog template with 8 embedded form blocks.
+
+At BlazeCraftTech, we build custom, mobile-first real estate websites with streamlined inquiry flows that convert local buyers better.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Creative Estcon Pvt. Ltd.","Saheed Nagar, Bhubaneswar","creativebuilders909@gmail.com","Not publicly listed","Has Website","https://creativeestcon.in/","1) Raw domain in <title> (""Home - creativeestcon.in"") and missing <meta name=""description""> (~2.14s HTML load).","Digital Marketing Solutions","Quick SEO & title fix for creativeestcon.in","Hi Creative Estcon team,
+
+I checked creativeestcon.in and noticed the homepage title is ""Home - creativeestcon.in"" with a missing meta description (~2.14s load).
+
+At BlazeCraftTech, we help builders fix technical SEO and search snippets to attract more Bhubaneswar and Puri buyers.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Skyline Estcon Pvt. Ltd.","Station Square, Kharvel Nagar, Bhubaneswar","skyline.estcon@gmail.com","0674-2530079 / 0674-2533379","Has Website","http://www.skylinebbsr.com/","1) Serves over insecure HTTP (no HTTPS) with zero <form> elements on homepage. 2) 4 separate <h1> tags and meta description duplicates company name.","Website Development","HTTPS & conversion upgrade for skylinebbsr.com","Hi Skyline Estcon team,
+
+I checked skylinebbsr.com and noticed it still loads over insecure HTTP, has no embedded inquiry form on the homepage, and uses 4 separate <h1> tags with a duplicate meta description.
+
+At BlazeCraftTech, we help real estate developers modernize legacy sites with HTTPS, mobile-first UX, and direct lead forms.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Ommbastu Buildcon Pvt. Ltd.","IRC Village, Jaydev Vihar, Bhubaneswar","ommbastubuildcon@gmail.com","+91 79786 65600 / +91 94370 34622","Has Website","https://ommbastubuildcon.com/","1) Missing <meta name=""description"">, zero <h1> tags, and 3-word <title> (""Omm Bastu Buildcon"") omitting Bhubaneswar/real estate.","Digital Marketing Solutions","Quick local SEO fix for ommbastubuildcon.com","Hi Ommbastu Buildcon team,
+
+I checked ommbastubuildcon.com and noticed the homepage is missing a meta description, has zero <h1> tags, and uses a 3-word title without Bhubaneswar or real estate keywords.
+
+At BlazeCraftTech, we help builders tighten on-page SEO so local buyers find your projects on Google.
+
+Would you be open to a quick 10-minute chat this week?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Abrilla Infra","Rasulgarh, Bhubaneswar","Not publicly listed","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building an online presence for Abrilla Infra","Hi Abrilla Infra team,
+
+I came across Abrilla Infra while researching real estate firms in Rasulgarh, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Yava Homes","Bhubaneswar","Not publicly listed","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building a dedicated website for Yava Homes","Hi Yava Homes team,
+
+I came across Yava Homes while researching real estate firms in Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Bhubaneswar Infra Tech Private Limited","Niladri Vihar, Chandrasekharpur, Bhubaneswar","bbsrinfra@gmail.com","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building an online presence for Bhubaneswar Infra Tech","Hi Bhubaneswar Infra Tech team,
+
+I came across Bhubaneswar Infra Tech while researching real estate firms in Chandrasekharpur, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Jai Shree Krishna Infra Private Limited","Khandagiri, Bhubaneswar","bijay.upadhyay11@gmail.com","+91 99377 68783","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building a website for Jai Shree Krishna Infra","Hi Jai Shree Krishna Infra team,
+
+I came across Jai Shree Krishna Infra while researching real estate firms in Khandagiri, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Dayanidhi Homes Infra Private Limited","IRC Village, Nayapalli, Bhubaneswar","dayanidhihomesinfra@gmail.com","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building a website for Dayanidhi Homes Infra","Hi Dayanidhi Homes Infra team,
+
+I came across Dayanidhi Homes Infra while researching real estate firms in Nayapalli, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Riut Developers Private Limited","Nayapalli, Bhubaneswar","Not publicly listed","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building an online presence for Riut Developers","Hi Riut Developers team,
+
+I came across Riut Developers while researching real estate firms in Nayapalli, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Prithviraj Builders","Chandrasekharpur, Bhubaneswar","Not publicly listed","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building a website for Prithviraj Builders","Hi Prithviraj Builders team,
+
+I came across Prithviraj Builders while researching real estate firms in Chandrasekharpur, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Motwani Constructions Pvt. Ltd.","Janpath, Unit-9, Bhubaneswar","motwaniconstructions@gmail.com","+91 9090102626 / +91 674-2915131","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building an online presence for Motwani Constructions","Hi Motwani Constructions team,
+
+I came across Motwani Constructions while researching real estate firms in Unit-9, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Narayan Agencies & Estate Pvt. Ltd.","Bapuji Nagar, Bhubaneswar","narayanestates@gmail.com","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building a website for Narayan Agencies & Estate","Hi Narayan Agencies & Estate team,
+
+I came across Narayan Agencies & Estate while researching real estate firms in Bapuji Nagar, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Narayan Construction Pvt. Ltd.","Jagamara, Khandagiri, Bhubaneswar","ncplbbsr@gmail.com","+91 9437386386 / 0674-2350066","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building an online presence for Narayan Construction","Hi Narayan Construction team,
+
+I came across Narayan Construction while researching real estate firms in Khandagiri, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Raj Anand Builders Pvt. Ltd.","Nayapalli, Bhubaneswar","rajanandestate1@gmail.com","+91 9337482375 / +91 9438716387","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building a website for Raj Anand Builders","Hi Raj Anand Builders team,
+
+I came across Raj Anand Builders while researching real estate firms in Nayapalli, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Reeta Structurals Pvt. Ltd.","Bapuji Nagar, Bhubaneswar","rspl.bbsr@gmail.com","+91 9437007580","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building an online presence for Reeta Structurals","Hi Reeta Structurals team,
+
+I came across Reeta Structurals while researching real estate firms in Bapuji Nagar, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Sandbricks Property Private Limited","Garage Chhak, Old Town, Bhubaneswar","sales@sandbricks.co.in","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building a dedicated website for Sandbricks Property","Hi Sandbricks Property team,
+
+I came across Sandbricks Property while researching real estate firms in Old Town, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Chinuminu Builders Private Limited","Sarbodaya Nagar, Puri","chinuminubuilders.pvtltd@gmail.com","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building an online presence for Chinuminu Builders","Hi Chinuminu Builders team,
+
+I came across Chinuminu Builders while researching real estate firms in Puri and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Orissa Twin City Builders Private Limited","Mahamadia Bazar, Cuttack","otcbpl@gmail.com","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building a website for Orissa Twin City Builders","Hi Orissa Twin City Builders team,
+
+I came across Orissa Twin City Builders while researching real estate firms in Cuttack and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Majestic Builder and Developers Private Limited","Buxibazar, Cuttack","majesticbuilderss@gmail.com","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building an online presence for Majestic Builders","Hi Majestic Builders team,
+
+I came across Majestic Builders while researching real estate firms in Buxibazar, Cuttack and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Jain Builders Pvt Ltd","Tinkonia Bagicha, Cuttack","jainbuilder@gmail.com","+91 90907 28555","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building a dedicated website for Jain Builders","Hi Jain Builders team,
+
+I came across Jain Builders while researching real estate firms in Cuttack and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Ashita Builders Private Limited","Jhola Sahi, Buxibazar, Cuttack","hhd.rahul@gmail.com","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building an online presence for Ashita Builders","Hi Ashita Builders team,
+
+I came across Ashita Builders while researching real estate firms in Buxibazar, Cuttack and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Om Sai Nath Real Estate and Construction Private Limited","BJB Nagar, Bhubaneswar","omsainath4realestate@gmail.com","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building a website for Om Sai Nath Real Estate","Hi Om Sai Nath Real Estate team,
+
+I came across Om Sai Nath Real Estate while researching real estate firms in BJB Nagar, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Skylines Real Estate Developers and Services Private Limited","Patrapada, Bhubaneswar","pandasshadev@gmail.com","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building an online presence for Skylines Real Estate","Hi Skylines Real Estate team,
+
+I came across Skylines Real Estate while researching real estate firms in Patrapada, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Khandagiri Real Estate & Developers Pvt. Ltd.","Pokhariput / Khandagiri, Bhubaneswar","kredbbsr@gmail.com","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building a website for Khandagiri Real Estate","Hi Khandagiri Real Estate team,
+
+I came across Khandagiri Real Estate while researching real estate firms in Khandagiri, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"GPR Projects & Construction Pvt. Ltd.","Moti Jharan, Sambalpur","sheetalsuri51@gmail.com","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building an online presence for GPR Projects","Hi GPR Projects team,
+
+I came across GPR Projects while researching real estate firms in Sambalpur and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Elegance Estcon Pvt. Ltd.","Saheed Nagar, Bhubaneswar","eleganceestcon@gmail.com","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building a website for Elegance Estcon","Hi Elegance Estcon team,
+
+I came across Elegance Estcon while researching real estate firms in Saheed Nagar, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"S N K S Estcon Pvt. Ltd.","Haridaspur, Bhubaneswar","snksestcon@gmail.com","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building an online presence for S N K S Estcon","Hi S N K S Estcon team,
+
+I came across S N K S Estcon while researching real estate firms in Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"JSB Estcon Pvt. Ltd.","Gautam Nagar, Nageswartangi, Bhubaneswar","nathnaresh001@gmail.com","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building a website for JSB Estcon","Hi JSB Estcon team,
+
+I came across JSB Estcon while researching real estate firms in Gautam Nagar, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Excel Estcon Pvt. Ltd.","Bankuala, Tankapani Road, Bhubaneswar","sraconsultants@gmail.com","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building an online presence for Excel Estcon","Hi Excel Estcon team,
+
+I came across Excel Estcon while researching real estate firms in Tankapani Road, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Nilamadhaba Realcon Pvt. Ltd.","Rasulgarh, Bhubaneswar","nilamadhabarealcon@gmail.com","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building a website for Nilamadhaba Realcon","Hi Nilamadhaba Realcon team,
+
+I came across Nilamadhaba Realcon while researching real estate firms in Rasulgarh, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Barabhuja Realcon Pvt. Ltd.","Baramunda, Bhubaneswar","barabhujarealcon@gmail.com","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building an online presence for Barabhuja Realcon","Hi Barabhuja Realcon team,
+
+I came across Barabhuja Realcon while researching real estate firms in Baramunda, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Swarnashree Realcon Pvt. Ltd.","Baramunda, Bhubaneswar","swarnashreerealcon@gmail.com","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building a website for Swarnashree Realcon","Hi Swarnashree Realcon team,
+
+I came across Swarnashree Realcon while researching real estate firms in Baramunda, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Subhadra Realcon Pvt. Ltd.","Laxmisagar, Bhubaneswar","daisy.msahoo@gmail.com","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building an online presence for Subhadra Realcon","Hi Subhadra Realcon team,
+
+I came across Subhadra Realcon while researching real estate firms in Laxmisagar, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"
+"Sidhiraj Realcon Pvt. Ltd.","Pandra, Rasulgarh, Bhubaneswar","BMOHANTY728@GMAIL.COM","Not publicly listed","No Website","None","No website - missing online discovery, trust, and web inquiry path","Website Development","Building a website for Sidhiraj Realcon","Hi Sidhiraj Realcon team,
+
+I came across Sidhiraj Realcon while researching real estate firms in Rasulgarh, Bhubaneswar and noticed you currently don't have a standalone company website—meaning local buyers searching online have no direct way to view your projects or submit an inquiry.
+
+At BlazeCraftTech, we build fast, mobile-first real estate websites with clear project showcases and direct inquiry forms to help developers and agencies capture local search traffic.
+
+Would you be open to a quick 10-minute chat this week to discuss setting this up?
+
+Best regards,
+Bomalu Manoj
+BlazeCraftTech","Draft Ready"

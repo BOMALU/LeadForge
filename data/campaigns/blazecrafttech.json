@@ -1,0 +1,25 @@
+{
+  "id": 1,
+  "name": "BlazeCraftTech",
+  "slug": "blazecrafttech",
+  "niche": "Real Estate Developers, Builders & Property Dealers",
+  "locations": [
+    "All Indian Metro Cities"
+  ],
+  "service_offered": "Professional Website Design & Full-Stack Web Development",
+  "ideal_customer_profile": "## Ideal Customer Profile (ICP)\n\n**Company:** BlazeCraftTech  \n**Target Market:** India  \n**Primary Industry:** Real Estate\n\n### Ideal Businesses\n- Real Estate Developers\n- Property Dealers & Brokers\n- Builders & Construction Companies\n- Residential & Commercial Property Consultants\n- Real Estate Investment Firms\n- Newly Established Real Estate Businesses\n\n### Business Size\nSmall and medium-sized businesses, local property firms, and growing real estate companies.\n\n### Website Requirements / Pain Points\n- No official business website\n- Broken or inaccessible website\n- Outdated website design\n- Poor mobile responsiveness\n- No property listing functionality\n- No enquiry forms or lead capture system\n- Weak online presence\n\n### Decision Makers\n- Founder / Owner\n- CEO / Managing Director\n- Business Director\n- Marketing Manager\n\n### Geographic Target\nAll major Indian metro cities, including Mumbai, Delhi NCR, Bengaluru, Hyderabad, Chennai, Kolkata, Pune, and Ahmedabad.\n\n### Buying Signals\n- Recently established company\n- New property project or development\n- Active business with no official website\n- Growing property inventory\n- Social media presence but no professional website\n\n### Services to Offer\n- Premium Real Estate Business Website\n- Property Listing & Search Portal\n- Lead Generation Website\n- Website Redesign & Modernization\n- Custom Full-Stack Web Application\n\n### Primary Objective\nIdentify qualified real estate businesses with genuine website development opportunities and convert them into BlazeCraftTech clients through personalized proposals and professional outreach.",
+  "sender_name": "Bomalu Manoj",
+  "sender_email": "manoj@blazecrafttech.com",
+  "sender_signature": "Best regards,\n\nBomalu  Manoj  \nBlazeCraftTech  \nhttps://blazecrafttech.com\n\nWeb Design | Full-Stack Development | Custom Web Solutions",
+  "daily_email_limit": 20,
+  "followup_delay_days": 3,
+  "max_followups": 1,
+  "auto_approve_followups": false,
+  "tone": "professional",
+  "scoring_threshold": 60,
+  "send_window_start": "09:00",
+  "send_window_end": "17:00",
+  "timezone": "UTC",
+  "lawful_basis": "B2B legitimate interest",
+  "status": "active"
+}

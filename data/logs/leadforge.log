@@ -1,0 +1,74 @@
+{"ts": "2026-12-06T09:59:50.360435+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T09:59:50.360682+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T09:59:50.360849+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T09:59:50.498874+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_outreach_job\" to job store \"default\""}
+{"ts": "2026-12-06T09:59:50.542126+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_imap_job\" to job store \"default\""}
+{"ts": "2026-12-06T09:59:50.576992+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_followup_job\" to job store \"default\""}
+{"ts": "2026-12-06T09:59:50.577261+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Scheduler started"}
+{"ts": "2026-12-06T09:59:50.584042+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Scheduler has been shut down"}
+{"ts": "2026-12-06T09:59:50.589495+00:00", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: GET https://api.search.brave.com/res/v1/web/search?q=Dentists+Austin%2C+TX&count=20 \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-06T09:59:50.590097+00:00", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: GET https://api.search.brave.com/res/v1/web/search?q=Dentists+Austin%2C+TX+contact&count=20 \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-06T09:59:50.590595+00:00", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: GET https://api.search.brave.com/res/v1/web/search?q=Dentists+Austin%2C+TX+services&count=20 \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-06T10:01:00.453338+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T10:01:00.453573+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T10:01:00.453737+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T10:01:00.583246+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_outreach_job\" to job store \"default\""}
+{"ts": "2026-12-06T10:01:00.617935+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_imap_job\" to job store \"default\""}
+{"ts": "2026-12-06T10:01:00.652406+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_followup_job\" to job store \"default\""}
+{"ts": "2026-12-06T10:01:00.652583+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Scheduler started"}
+{"ts": "2026-12-06T10:01:00.658365+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Scheduler has been shut down"}
+{"ts": "2026-12-06T10:01:00.665789+00:00", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: GET https://api.search.brave.com/res/v1/web/search?q=Dentists+Austin%2C+TX&count=20 \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-06T10:01:00.666567+00:00", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: GET https://api.search.brave.com/res/v1/web/search?q=Dentists+Austin%2C+TX+contact&count=20 \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-06T10:01:00.667037+00:00", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: GET https://api.search.brave.com/res/v1/web/search?q=Dentists+Austin%2C+TX+services&count=20 \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-06T10:01:15.905454+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T10:01:15.905696+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T10:01:15.905881+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T10:01:15.972957+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_outreach_job\" to job store \"default\""}
+{"ts": "2026-12-06T10:01:16.016106+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_imap_job\" to job store \"default\""}
+{"ts": "2026-12-06T10:01:16.049976+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_followup_job\" to job store \"default\""}
+{"ts": "2026-12-06T10:01:16.050147+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Scheduler started"}
+{"ts": "2026-12-06T10:01:16.054156+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Scheduler has been shut down"}
+{"ts": "2026-12-06T10:01:16.059832+00:00", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: GET https://api.search.brave.com/res/v1/web/search?q=Dentists+Austin%2C+TX&count=20 \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-06T10:01:16.060444+00:00", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: GET https://api.search.brave.com/res/v1/web/search?q=Dentists+Austin%2C+TX+contact&count=20 \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-06T10:01:16.060868+00:00", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: GET https://api.search.brave.com/res/v1/web/search?q=Dentists+Austin%2C+TX+services&count=20 \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-06T10:02:23.864206+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T10:02:23.864466+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T10:02:23.864619+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T10:02:23.928738+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_outreach_job\" to job store \"default\""}
+{"ts": "2026-12-06T10:02:23.961524+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_imap_job\" to job store \"default\""}
+{"ts": "2026-12-06T10:02:23.995890+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_followup_job\" to job store \"default\""}
+{"ts": "2026-12-06T10:02:23.996022+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Scheduler started"}
+{"ts": "2026-12-06T10:02:24.001145+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Scheduler has been shut down"}
+{"ts": "2026-12-06T10:02:24.007478+00:00", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: GET https://api.search.brave.com/res/v1/web/search?q=Dentists+Austin%2C+TX&count=20 \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-06T10:02:24.008126+00:00", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: GET https://api.search.brave.com/res/v1/web/search?q=Dentists+Austin%2C+TX+contact&count=20 \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-06T10:02:24.008605+00:00", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: GET https://api.search.brave.com/res/v1/web/search?q=Dentists+Austin%2C+TX+services&count=20 \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-06T10:05:13.996812+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T10:05:13.997045+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T10:05:13.997194+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T10:05:14.065676+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_outreach_job\" to job store \"default\""}
+{"ts": "2026-12-06T10:05:14.100434+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_imap_job\" to job store \"default\""}
+{"ts": "2026-12-06T10:05:14.133389+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_followup_job\" to job store \"default\""}
+{"ts": "2026-12-06T10:05:14.133556+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Scheduler started"}
+{"ts": "2026-12-06T10:05:14.137982+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Scheduler has been shut down"}
+{"ts": "2026-12-06T10:05:14.144908+00:00", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: GET https://api.search.brave.com/res/v1/web/search?q=Dentists+Austin%2C+TX&count=20 \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-06T10:05:14.145694+00:00", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: GET https://api.search.brave.com/res/v1/web/search?q=Dentists+Austin%2C+TX+contact&count=20 \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-06T10:05:14.146280+00:00", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: GET https://api.search.brave.com/res/v1/web/search?q=Dentists+Austin%2C+TX+services&count=20 \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-06T10:06:26.337279+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T10:06:26.338379+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T10:06:26.339470+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T10:06:26.383054+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_outreach_job\" to job store \"default\""}
+{"ts": "2026-12-06T10:06:26.394059+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_imap_job\" to job store \"default\""}
+{"ts": "2026-12-06T10:06:26.405223+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_followup_job\" to job store \"default\""}
+{"ts": "2026-12-06T10:06:26.405731+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Scheduler started"}
+{"ts": "2026-12-06T10:06:26.413259+00:00", "level": "INFO", "logger": "app.api.main", "msg": "APScheduler started"}
+{"ts": "2026-12-06T10:09:52.082470+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T10:09:52.082699+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T10:09:52.082843+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Adding job tentatively -- it will be properly scheduled when the scheduler starts"}
+{"ts": "2026-12-06T10:09:52.188819+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_outreach_job\" to job store \"default\""}
+{"ts": "2026-12-06T10:09:52.198405+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_imap_job\" to job store \"default\""}
+{"ts": "2026-12-06T10:09:52.210081+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Added job \"_run_followup_job\" to job store \"default\""}
+{"ts": "2026-12-06T10:09:52.210451+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Scheduler started"}
+{"ts": "2026-12-06T10:09:52.223089+00:00", "level": "INFO", "logger": "apscheduler.scheduler", "msg": "Scheduler has been shut down"}
+{"ts": "2026-12-06T10:09:52.235735+00:00", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: GET https://api.search.brave.com/res/v1/web/search?q=Dentists+Austin%2C+TX&count=20 \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-06T10:09:52.236981+00:00", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: GET https://api.search.brave.com/res/v1/web/search?q=Dentists+Austin%2C+TX+contact&count=20 \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-06T10:09:52.247193+00:00", "level": "INFO", "logger": "httpx", "msg": "HTTP Request: GET https://api.search.brave.com/res/v1/web/search?q=Dentists+Austin%2C+TX+services&count=20 \"HTTP/1.1 200 OK\""}
