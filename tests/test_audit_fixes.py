@@ -184,7 +184,8 @@ def test_aud_008_edit_resanitizes_subject_and_footer(db_session, tmp_path: Path)
     assert not draft.subject.lower().startswith("re:")
     assert "\r" not in draft.subject and "\n" not in draft.subject
     assert "unsubscribe" in draft.body_text.lower()
-    assert "Austin, TX" in draft.body_text
+    from app.core.config import get_settings
+    assert get_settings().sender_physical_address in draft.body_text
 
     # build_email_message must also reject/strip header injection newlines
     msg = build_email_message(campaign, "edit@test.example", "Hi\r\nBcc: bad@x.com", draft.body_text, "<id@ex.com>")

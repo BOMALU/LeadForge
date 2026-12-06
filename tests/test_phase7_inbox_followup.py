@@ -38,8 +38,11 @@ def _setup_sent_lead(db_session, campaign, name: str, email: str, sent_days_ago:
     )
     db_session.add(draft)
     db_session.commit()
+    campaign.send_window_start = "00:00"
+    campaign.send_window_end = "23:59"
+    db_session.commit()
     approve_draft(db_session, draft.id)
-    enqueue_approved_draft(db_session, campaign, draft, lead)
+    enqueue_approved_draft(db_session, campaign, draft, lead, scheduled_for=datetime.now(UTC) - timedelta(minutes=1))
     sent = process_outreach_queue(db_session, dry_run=True)[0]
     sent.sent_at = datetime.now(UTC) - timedelta(days=sent_days_ago)
     db_session.commit()

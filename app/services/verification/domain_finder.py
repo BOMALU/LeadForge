@@ -17,6 +17,22 @@ DIRECTORY_DOMAINS = frozenset(
         "mapquest.com",
         "openstreetmap.org",
         "foursquare.com",
+        "magicbricks.com",
+        "99acres.com",
+        "housing.com",
+        "nobroker.in",
+        "justdial.com",
+        "indiamart.com",
+        "sulekha.com",
+        "scribd.com",
+        "commonfloor.com",
+        "makaan.com",
+        "squareyards.com",
+        "realestateindia.com",
+        "realestateindiaonline.com",
+        "mumbaipropertyexchange.com",
+        "addressofchoice.com",
+        "truedirectory.co",
     }
 )
 

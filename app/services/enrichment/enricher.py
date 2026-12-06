@@ -1,7 +1,7 @@
 """Business enrichment: merges verification outputs with public company, contact, and tech signals."""
 
 import re
-from urllib.parse import urljoin
+from urllib.parse import unquote, urljoin
 
 from bs4 import BeautifulSoup
 from sqlalchemy import select
@@ -56,7 +56,7 @@ def extract_enrichment_from_html(lead: Lead, html: str, source_url: str) -> dict
         for a in soup.find_all("a", href=True):
             href = str(a["href"]).strip()
             if href.lower().startswith("mailto:"):
-                addr = href[7:].split("?")[0].strip().lower()
+                addr = unquote(href[7:].split("?")[0]).strip().lower()
                 if addr and "@" in addr and addr not in seen_emails:
                     seen_emails.add(addr)
                     emails_found.append({"email": addr, "source_url": source_url})

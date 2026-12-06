@@ -111,9 +111,33 @@ def _run_followup_job() -> None:
 def build_and_configure_scheduler() -> BackgroundScheduler:
     """Create persistent APScheduler and register outreach, IMAP, and follow-up jobs."""
     sched = create_persistent_scheduler()
-    sched.add_job(_run_outreach_job, "interval", minutes=5, id="outreach_queue_job", replace_existing=True)
-    sched.add_job(_run_imap_job, "interval", minutes=10, id="imap_poll_job", replace_existing=True)
-    sched.add_job(_run_followup_job, "interval", minutes=60, id="followup_scheduler_job", replace_existing=True)
+    sched.add_job(
+        _run_outreach_job,
+        "interval",
+        minutes=5,
+        id="outreach_queue_job",
+        replace_existing=True,
+        max_instances=1,
+        coalesce=True,
+    )
+    sched.add_job(
+        _run_imap_job,
+        "interval",
+        minutes=10,
+        id="imap_poll_job",
+        replace_existing=True,
+        max_instances=1,
+        coalesce=True,
+    )
+    sched.add_job(
+        _run_followup_job,
+        "interval",
+        minutes=60,
+        id="followup_scheduler_job",
+        replace_existing=True,
+        max_instances=1,
+        coalesce=True,
+    )
     return sched
 
 

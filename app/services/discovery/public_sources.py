@@ -11,10 +11,31 @@ logger = get_logger(__name__)
 OVERPASS_URL = "https://overpass-api.de/api/interpreter"
 
 
+CITY_ALIASES = {
+    "delhi ncr": "Delhi",
+    "ncr": "Delhi",
+    "bangalore": "Bengaluru",
+}
+
+
 def _build_overpass_query(niche: str, location: str, limit: int = 50) -> str:
     """Build an Overpass QL query for named businesses in a city/area."""
-    city = location.split(",")[0].strip().replace('"', "")
-    tag_hint = niche.strip().lower().replace('"', "")
+    raw_city = location.split(",")[0].strip().replace('"', "")
+    city = CITY_ALIASES.get(raw_city.lower(), raw_city)
+    niche_lower = niche.lower()
+    if any(k in niche_lower for k in ("real estate", "property", "builder", "developer")):
+        return f"""
+[out:json][timeout:25];
+area["name"="{city}"]->.searchArea;
+(
+  node["name"]["office"="estate_agent"](area.searchArea);
+  node["name"]["office"="property_management"](area.searchArea);
+  node["name"]["office"="construction_company"](area.searchArea);
+  node["name"]["shop"="estate_agent"](area.searchArea);
+  way["name"]["office"="estate_agent"](area.searchArea);
+);
+out center {limit};
+"""
     return f"""
 [out:json][timeout:25];
 area["name"="{city}"]->.searchArea;

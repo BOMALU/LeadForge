@@ -99,6 +99,8 @@ def test_daily_limiter_warmup_and_dry_run_send(db_session, tmp_path: Path):
             sender_email="alex@example.com",
             sender_signature="Alex",
             daily_email_limit=20,
+            send_window_start="00:00",
+            send_window_end="23:59",
         ),
         export_dir=tmp_path,
     )

@@ -55,6 +55,8 @@ async def test_end_to_end_dry_run_pipeline(db_session, tmp_path: Path):
             followup_delay_days=3,
             max_followups=1,
             scoring_threshold=50,
+            send_window_start="00:00",
+            send_window_end="23:59",
         ),
         export_dir=tmp_path,
     )
